@@ -1,4 +1,4 @@
-<img align="right" width="230" alt="Banner" src="./banner.png" />
+<img align="right" width="230" alt="Banner" src="./banner.jpg" />
 
 # Erick Sanez
 
