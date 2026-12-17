@@ -17,7 +17,6 @@
 ![Java](https://img.shields.io/badge/Java-0d1117?style=flat-square&logo=openjdk&logoColor=F89820)
 ![JavaFX](https://img.shields.io/badge/JavaFX-0d1117?style=flat-square&logo=openjdk&logoColor=5382A1)
 ![Maven](https://img.shields.io/badge/Maven-0d1117?style=flat-square&logo=apachemaven&logoColor=C71A36)
-![SQLite](https://img.shields.io/badge/SQLite-0d1117?style=flat-square&logo=sqlite&logoColor=44A5E0)
 ![Gson / JSON](https://img.shields.io/badge/Gson%20%2F%20JSON-0d1117?style=flat-square&logo=json&logoColor=FFFFFF)
 ![Oracle SQL](https://img.shields.io/badge/Oracle%20SQL-0d1117?style=flat-square&logo=oracle&logoColor=F80000)
 ![CSS](https://img.shields.io/badge/CSS-0d1117?style=flat-square&logo=css3&logoColor=1572B6)
