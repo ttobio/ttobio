@@ -1,6 +1,6 @@
 <img align="right" width="230" alt="Banner" src="./banner.jpg" />
 
-# Erick Sanez
+# Erick Jhon
 
 `Ingeniería en Informática @Duoc UC`  
 
