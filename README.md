@@ -29,7 +29,7 @@
 
 ---
 
-### Proyectos destacados
+### Mi Primer Proyecto [Año 1 de carrera]
 
 | Proyecto | Qué hace | Stack |
 | :--- | :--- | :--- |
